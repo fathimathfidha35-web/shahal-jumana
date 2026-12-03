@@ -1,4 +1,4 @@
-const weddingDate = new Date("April 18, 2027 10:00:00").getTime();
+const weddingDate = new Date("December 19, 2026 10:00:00").getTime();
 
 const countdown = setInterval(function() {
 
